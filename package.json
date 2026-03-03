@@ -1,0 +1,30 @@
+{
+  "name": "discord-utility-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot with useful utility slash commands",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src/ tests/"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "slash-commands",
+    "utility"
+  ],
+  "author": "Nicolas Boggioni Troncoso",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "@jest/globals": "^29.7.0"
+  }
+}
